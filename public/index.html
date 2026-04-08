@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aktau Weather Care</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="iphone">
+        <div class="header">
+            <h1>Ақтау</h1>
+            <div class="temp">38°</div>
+            <p>Қазір өте ыстық!</p>
+            <div class="uv-badge">⚠️ UV: Өте жоғары (9)</div>
+        </div>
+
+        <div class="card water-card">
+            <h3>Су ішуді бақылау</h3>
+            <div class="progress-text" id="water-val">0 / 2000 мл</div>
+            <div class="btn-group">
+                <button onclick="addWater(250)">+250 мл</button>
+                <button onclick="addWater(500)">+500 мл</button>
+            </div>
+        </div>
+
+        <div class="card ai-card">
+            <h3>AI Ассистент</h3>
+            <div id="chat" class="chat-display">Сәлем! Дала өте ыстық. Қалай көмектесе аламын?</div>
+            <div class="input-row">
+                <input type="text" id="ai-q" placeholder="Сұрақ қою...">
+                <button onclick="askAI()">➜</button>
+            </div>
+        </div>
+
+        <div class="card mall-card">
+            <h3>Салқындау орындары 📍</h3>
+            <p>Ақтау Молл — 1.2 км</p>
+            <p>Конильді Шұғыла — 0.5 км</p>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
